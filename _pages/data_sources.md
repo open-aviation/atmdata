@@ -127,6 +127,8 @@ The European Aircraft Noise Services (EANS) <https://www.eans.net/> provides dat
 - France: [bruitparif.fr](https://rumeur.bruitparif.fr/) in the Greater Paris area
 - The Netherlands: [explane.org](https://reports.explane.org/nl/) or data from [NOMOS sensors](https://noiselab.casper.aero/ams/#page=actual) around Schiphol airport
 
+[Planesmap open data](https://planesmap.com/en/open-data/) estimates aircraft noise exposure for 678 towns near 88 airports in 16 countries: loud aircraft per day and passes per night, by month and by local hour. The figures are modelled from ADSB.lol archives, not measured. CSV files, ODbL licence, no registration.
+
 ## <i class="fas fa-smog"></i> Air quality
 
 The European Environment Agency makes some measurements available through the [following interface](http://discomap.eea.europa.eu/map/fme/AirQualityExport.htm). More specifically in the following countries:
